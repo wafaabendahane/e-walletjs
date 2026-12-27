@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ILISI Wallet - Connexion</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="page-connexion">
+  <!-- Panneau de présentation (décoratif) -->
+  <aside class="panneau-marque">
+    <div class="logo logo-clair">
+      <span class="logo-icone">₩</span>
+      <span class="logo-nom">ILSI Wallet</span>
+    </div>
+
+    <div class="accroche">
+      <h2>E-Wallet,<br><span>simplement.</span></h2>
+      <p>Déposez, retirez, envoyez et suivez chaque dirham depuis un seul endroit.</p>
+    </div>
+
+    <div class="carte-bancaire carte-flottante">
+      <div class="cb-haut">
+        <span class="cb-puce"></span>
+        <span class="cb-sans-contact">)))</span>
+      </div>
+      <div class="cb-numero">??????</div>
+      <div class="cb-bas">
+        <div><small>Titulaire : </small><span> ?</span></div>
+        <div><small>Expire</small><span>?</span></div>
+      </div>
+    </div>
+
+    <ul class="atouts">
+      <li><span>⚡</span> Opérations instantanées</li>
+      <li><span>📊</span> Historique clair et filtrable</li>
+      <li><span>🌍</span> Solde en MAD, EUR ou USD</li>
+    </ul>
+  </aside>
+
+  <!-- Zone de connexion -->
+  <main class="zone-formulaire">
+    <div class="carte-connexion">
+      <div class="logo logo-mobile">
+        <span class="logo-icone">₩</span>
+        <span class="logo-nom">ILSI Wallet</span>
+      </div>
+
+      <h1> Connexion </h1>
+      <p class="sous-titre">Connectez-vous pour accéder à votre portefeuille.</p>
+
+      <!-- Une simple div (et non un <form>) : le bouton ne recharge pas la page -->
+      <div id="form-connexion">
+        <div class="champ">
+          <label for="email">Adresse e-mail</label>
+          <div class="saisie">
+            <span class="saisie-icone">✉</span>
+            <input id="email" name="email" type="email" placeholder="example@ilisi.ma" autocomplete="username">
+          </div>
+        </div>
+        <div class="champ">
+          <label for="mdp">Mot de passe</label>
+          <div class="saisie">
+            <span class="saisie-icone">🔒</span>
+            <input id="mdp" name="mdp" type="password" placeholder="Votre mot de passe" autocomplete="current-password">
+            <button id="btn-afficher-mdp" type="button" class="btn-lien">Afficher</button>
+          </div>
+        </div>
+        <div class="ligne-options">
+          <label class="case">
+            <input id="souvenir" type="checkbox"> Se souvenir de moi
+          </label>
+          <a href="#" id="lien-oubli">Mot de passe oublié ?</a>
+        </div>
+
+        <p id="message-erreur" class="message-erreur" role="alert"></p>
+
+        <button id="btn-connexion" type="button" class="btn-principal">Se connecter <span>→</span></button>
+      </div>
+
+      <p class="bas-carte">Pas encore de compte ? <a href="#" id="lien-inscription">Créer un compte</a></p>
+      <p class="avertissement"> Projet pédagogique </p>
+    </div>
+  </main>
+  <script src="connexion.js"></script>
+</body>
+</html>

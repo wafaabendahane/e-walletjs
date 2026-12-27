@@ -1,0 +1,183 @@
+
+
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>ILISI Wallet - Inscription</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="page-connexion">
+
+    <!-- Panneau de présentation -->
+    <aside class="panneau-marque">
+
+        <div class="logo logo-clair">
+            <span class="logo-icone">₩</span>
+            <span class="logo-nom">ILISI Wallet</span>
+        </div>
+
+        <div class="accroche">
+            <h2>Rejoignez-nous,<br><span>simplement.</span></h2>
+            <p>Créez votre compte et gérez votre portefeuille en toute simplicité.</p>
+        </div>
+
+        <ul class="atouts">
+            <li><span>⚡</span> Opérations instantanées</li>
+            <li><span>📊</span> Historique clair et filtrable</li>
+            <li><span>🌍</span> Solde en MAD, EUR ou USD</li>
+        </ul>
+
+    </aside>
+
+    <!-- Formulaire d'inscription -->
+    <main class="zone-formulaire">
+
+        <div class="carte-connexion">
+
+            <div class="logo logo-mobile">
+                <span class="logo-icone">₩</span>
+                <span class="logo-nom">ILSI Wallet</span>
+            </div>
+
+            <h1>Créer un compte</h1>
+
+            <p class="sous-titre">
+                Remplissez les informations pour rejoindre ILISI Wallet.
+            </p>
+
+            <div id="form-inscription">
+
+                <!-- Nom -->
+                <div class="champ">
+                    <label for="nom">Nom complet</label>
+                    <div class="saisie">
+                        <input id="nom" type="text" placeholder="Votre nom complet">
+                    </div>
+                </div>
+
+                <!-- Email -->
+                <div class="champ">
+                    <label for="email">Adresse e-mail</label>
+                    <div class="saisie">
+                        <span class="saisie-icone">✉</span>
+                        <input id="email" type="email" placeholder="example@ilisi.ma">
+                    </div>
+                </div>
+
+                <!-- Sexe -->
+                <div class="champ">
+                    <label for="sexe">Sexe</label>
+                    <div class="saisie">
+                        <select id="sexe">
+                            <option value="">Sélectionner le sexe</option>
+                            <option value="Femme">Femme</option>
+                            <option value="Homme">Homme</option>
+                        </select>
+                    </div>
+                </div>
+
+                <!-- Date de naissance -->
+                <div class="champ">
+                    <label for="date-naissance">Date de naissance</label>
+                    <div class="saisie">
+                        <input id="date-naissance" type="date">
+                    </div>
+                </div>
+
+                <!-- Téléphone -->
+                <div class="champ">
+                    <label for="telephone">Téléphone</label>
+                    <div class="saisie">
+                        <input id="telephone" type="tel" placeholder="Votre numéro de téléphone">
+                    </div>
+                </div>
+
+                <!-- Adresse -->
+                <div class="champ">
+                    <label for="adresse">Adresse</label>
+                    <div class="saisie">
+                        <input id="adresse" type="text" placeholder="Votre adresse">
+                    </div>
+                </div>
+
+                <!-- CIN -->
+                <div class="champ">
+                    <label for="cin">Numéro CIN</label>
+                    <div class="saisie">
+                        <input id="cin" type="text" placeholder="Ex : AB123456">
+                    </div>
+                </div>
+
+                <!-- Nationalité -->
+                <div class="champ">
+                    <label for="nationalite">Nationalité</label>
+                    <div class="saisie">
+                        <input id="nationalite" type="text" placeholder="Votre nationalité">
+                    </div>
+                </div>
+
+                <!-- Devise -->
+                <div class="champ">
+                    <label for="devise">Devise du portefeuille</label>
+                    <div class="saisie">
+                        <select id="devise">
+                            <option value="">Choisir une devise</option>
+                            <option value="MAD">Dirham marocain (MAD)</option>
+                            <option value="EUR">Euro (EUR)</option>
+                            <option value="USD">Dollar américain (USD)</option>
+                        </select>
+                    </div>
+                </div>
+
+                <!-- Mot de passe -->
+                <div class="champ">
+                    <label for="mdp">Mot de passe</label>
+                    <div class="saisie">
+                        <span class="saisie-icone">🔒</span>
+                        <input id="mdp" type="password" placeholder="Créer un mot de passe">
+                        <button id="btn-afficher-mdp" type="button" class="btn-lien">
+                            Afficher
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Confirmation du mot de passe -->
+                <div class="champ">
+                    <label for="confirmation">Confirmer le mot de passe</label>
+                    <div class="saisie">
+                        <span class="saisie-icone">🔒</span>
+                        <input id="confirmation" type="password" placeholder="Confirmer votre mot de passe">
+                    </div>
+                </div>
+
+                <p id="message-erreur" class="message-erreur" role="alert"></p>
+
+                <button id="btn-inscription" type="button" class="btn-principal">
+                    Créer mon compte <span>→</span>
+                </button>
+
+            </div>
+
+            <p class="bas-carte">
+                Vous avez déjà un compte ?
+                <a href="index.html">Se connecter</a>
+            </p>
+
+            <p class="avertissement">Projet pédagogique</p>
+
+        </div>
+
+    </main>
+
+    <script src="inscription.js"></script>
+
+</body>
+</html>

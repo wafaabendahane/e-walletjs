@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ILSI Wallet - Mon portefeuille</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="page-accueil">
+
+  <header class="entete">
+    <div class="logo">
+      <span class="logo-icone">₩</span>
+      <span class="logo-nom">ILSI Wallet</span>
+    </div>
+    <div class="utilisateur">
+      <span class="avatar">??</span>
+      <div class="utilisateur-texte">
+        <small>Bonjour,</small>
+        <strong id="titulaire">??</strong>
+      </div>
+      <button id="btn-deconnexion" type="button" class="btn-secondaire">Déconnexion</button>
+    </div>
+  </header>
+
+  <main class="tableau-de-bord">
+
+    <!-- Solde -->
+    <section class="carte-bancaire carte-solde">
+      <div class="cb-haut">
+        <h2>Solde disponible</h2>
+        <span class="cb-puce"></span>
+      </div>
+      <p class="solde"><span id="solde">???</span> <span id="devise-affichee">???</span></p>
+      <div class="cb-bas">
+        <div><small>Titulaire</small><span>??</span></div>
+        <div class="choix-devise">
+          <label for="devise">Afficher en</label>
+          <select id="devise">
+            <option value="MAD">MAD</option>
+            <option value="EUR">EUR</option>
+            <option value="USD">USD</option>
+          </select>
+        </div>
+      </div>
+    </section>
+
+    <!-- Résumé -->
+    <section class="resume">
+      <div class="stat stat-depot">
+        <span class="stat-icone">↓</span>
+        <div><small>Dépôts</small><strong><span id="total-depots">??</span> MAD</strong></div>
+      </div>
+      <div class="stat stat-retrait">
+        <span class="stat-icone">↑</span>
+        <div><small>Retraits</small><strong><span id="total-retraits">??</span> MAD</strong></div>
+      </div>
+      <div class="stat stat-nombre">
+        <span class="stat-icone">#</span>
+        <div><small>Opérations</small><strong id="nb-operations">?</strong></div>
+      </div>
+    </section>
+
+    <!-- Dépôt et retrait -->
+    <section class="carte">
+      <div class="carte-titre"><span class="pastille">＋</span><h2>Nouvelle opération</h2></div>
+      <form id="form-operation" novalidate>
+        <div class="champ">
+          <label for="type-operation">Type</label>
+          <select id="type-operation">
+            <option value="depot">Dépôt</option>
+            <option value="retrait">Retrait</option>
+          </select>
+        </div>
+        <div class="champ">
+          <label for="montant">Montant</label>
+          <div class="saisie saisie-mad"><span class="saisie-icone">MAD</span>
+            <input id="montant" type="number" min="0" step="0.01" placeholder="0,00"></div>
+        </div>
+        <div class="champ">
+          <label for="libelle">Libellé</label>
+          <input id="libelle" type="text" placeholder="Ex. : courses, salaire…">
+        </div>
+        <p id="message-operation" class="message-erreur" role="alert"></p>
+        <button id="btn-valider" type="submit" class="btn-principal">Valider l'opération</button>
+      </form>
+    </section>
+
+    <!-- Virement -->
+    <section class="carte">
+      <div class="carte-titre"><span class="pastille pastille-violette">⇄</span><h2>Virement</h2></div>
+      <form id="form-virement" novalidate>
+        <div class="champ">
+          <label for="destinataire">Destinataire</label>
+          <div class="saisie"><span class="saisie-icone">@</span>
+            <input id="destinataire" type="email" placeholder="adresse e-mail du destinataire"></div>
+        </div>
+        <div class="champ">
+          <label for="montant-virement">Montant</label>
+          <div class="saisie saisie-mad"><span class="saisie-icone">MAD</span>
+            <input id="montant-virement" type="number" min="0" step="0.01" placeholder="0,00"></div>
+        </div>
+        <p id="etat-virement" class="etat"></p>
+        <button id="btn-virement" type="submit" class="btn-principal btn-violet">Envoyer l'argent</button>
+      </form>
+    </section>
+
+    <!-- Historique -->
+    <section class="carte carte-historique">
+      <div class="titre-historique">
+        <div class="carte-titre"><span class="pastille pastille-grise">☰</span><h2>Historique</h2></div>
+        <div class="filtres">
+          <button id="filtre-tout" type="button" class="filtre actif">Tout</button>
+          <button id="filtre-depots" type="button" class="filtre">Dépôts</button>
+          <button id="filtre-retraits" type="button" class="filtre">Retraits</button>
+          <select id="tri">
+            <option value="date">Trier par date</option>
+            <option value="montant">Trier par montant</option>
+          </select>
+        </div>
+      </div>
+      <ul id="historique" class="historique">
+        <li class="vide"><span class="vide-icone">🧾</span>Aucune opération pour le moment.</li>
+      </ul>
+      <p class="total">Total affiché : <span id="total">0,00</span> MAD</p>
+    </section>
+
+  </main>
+
+  <footer class="pied">Projet pédagogique ILISI : aucune donnée réelle n'est utilisée ni envoyée.</footer>
+
+  <script src="accueil.js"></script>
+</body>
+</html>
