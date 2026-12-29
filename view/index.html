@@ -65,7 +65,7 @@
           <div class="saisie">
             <span class="saisie-icone">🔒</span>
             <input id="mdp" name="mdp" type="password" placeholder="Votre mot de passe" autocomplete="current-password">
-            <button id="btn-afficher-mdp" type="button" class="btn-lien">Afficher</button>
+            <button id="btn-afficher-mdp" type="submit" class="btn-lien">Afficher</button>
           </div>
         </div>
         <div class="ligne-options">
@@ -77,13 +77,13 @@
 
         <p id="message-erreur" class="message-erreur" role="alert"></p>
 
-        <button id="btn-connexion" type="button" class="btn-principal">Se connecter <span>→</span></button>
+        <button id="btn-connexion" type="submit" class="btn-principal">Se connecter <span>→</span></button>
       </div>
 
       <p class="bas-carte">Pas encore de compte ? <a href="#" id="lien-inscription">Créer un compte</a></p>
       <p class="avertissement"> Projet pédagogique </p>
     </div>
   </main>
-  <script src="connexion.js"></script>
+  <script src="../controleur/connexion.js" type="module"></script>
 </body>
 </html>
